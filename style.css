@@ -137,13 +137,13 @@ h1, h2, h3, h4, .font-serif {
 }
 @media (min-width: 992px) {
   .hero-impact-wrapper {
-    padding-bottom: 3rem;
+    padding-bottom: 7.25rem;
   }
   .hero-bridge-card {
     position: absolute;
     right: 0;
     bottom: 0;
-    max-width: 310px;
+    max-width: 295px;
   }
 }
 
