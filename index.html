@@ -1,0 +1,1563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACT | American College of Technology</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap CSS and Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-xl navbar-light bg-white sticky-top border-bottom shadow-sm py-2">
+    <div class="container-fluid px-3 px-xl-4 px-xxl-5">
+      <a class="navbar-brand d-flex align-items-center gap-2 text-nowrap me-2" href="#hero">
+        <img src="images/act-logo.png" alt="American College of Technology Logo" width="64" height="64" class="flex-shrink-0 act-logo-shadow" />
+        <span class="d-flex flex-column lh-1">
+          <span class="fw-bold text-act-navy font-serif fs-5">ACT</span>
+          <span class="text-secondary d-none d-sm-inline" style="font-size: 0.72rem;">American College of Technology</span>
+        </span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#actNavbar" aria-controls="actNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="actNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center gap-xl-1">
+          <li class="nav-item">
+            <a class="nav-link fw-semibold px-3 py-2 nav-link-act-active active text-nowrap" aria-current="page" href="#hero">Home</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle px-2 px-xxl-3 text-act-navy fw-medium text-nowrap" href="#impact" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+            <ul class="dropdown-menu shadow-sm border-0 rounded-3">
+              <li><a class="dropdown-item" href="#impact">Our Impact &amp; Story</a></li>
+              <li><a class="dropdown-item" href="#capacity">Integrated Capacity</a></li>
+              <li><a class="dropdown-item" href="#partners">Trusted Partners</a></li>
+              <li><a class="dropdown-item" href="#contact">Contact Us</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle px-2 px-xxl-3 text-act-navy fw-medium text-nowrap" href="#programs" role="button" data-bs-toggle="dropdown" aria-expanded="false">Academic Programs</a>
+            <ul class="dropdown-menu shadow-sm border-0 rounded-3">
+              <li><a class="dropdown-item" href="#programs">Undergraduate Degrees</a></li>
+              <li><a class="dropdown-item" href="#programs">Postgraduate Degrees</a></li>
+              <li><a class="dropdown-item" href="#programs">International &amp; Online</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle px-2 px-xxl-3 text-act-navy fw-medium text-nowrap" href="#capacity" role="button" data-bs-toggle="dropdown" aria-expanded="false">Training &amp; Consulting</a>
+            <ul class="dropdown-menu shadow-sm border-0 rounded-3">
+              <li><a class="dropdown-item" href="#capacity">Workforce Development</a></li>
+              <li><a class="dropdown-item" href="#capacity">Digital Transformation</a></li>
+              <li><a class="dropdown-item" href="#capacity">Management Consulting</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle px-2 px-xxl-3 text-act-navy fw-medium text-nowrap" href="#news" role="button" data-bs-toggle="dropdown" aria-expanded="false">News &amp; Others</a>
+            <ul class="dropdown-menu shadow-sm border-0 rounded-3">
+              <li><a class="dropdown-item" href="#news">Latest News &amp; Updates</a></li>
+              <li><a class="dropdown-item" href="#testimonials">Community Voices</a></li>
+              <li><a class="dropdown-item" href="#faq">FAQ</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="d-flex flex-column flex-xl-row align-items-stretch align-items-xl-center gap-2 mt-2 mt-xl-0">
+          <a href="#contact" class="btn btn-sm btn-act-safety rounded-pill px-3 py-2 text-nowrap">Your Safety Matters</a>
+          <a href="#cta" class="btn btn-sm btn-outline-secondary text-act-navy rounded-3 px-3 py-2 text-nowrap fw-medium">Login</a>
+          <a href="#cta" class="btn btn-sm btn-act-gold rounded-3 px-3 py-2 text-nowrap">Apply Now</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero section -->
+  <header id="hero" class="bg-act-navy-gradient text-white py-5">
+    <div class="container py-lg-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="badge rounded-pill glass-card text-act-gold text-uppercase fw-semibold px-3 py-2 mb-3" style="letter-spacing: 0.06em;">
+            <i class="bi bi-stars me-1"></i> FDRE ETA Accredited Institution
+          </span>
+
+          <h1 class="display-4 fw-bold lh-sm mb-3">
+            Ethiopia's Gateway to
+            <span class="d-block text-act-gold">International</span>
+            Higher Education
+          </h1>
+
+          <p class="lead text-white-50 mb-4" style="font-size: 1.05rem;">
+            Accredited programs, globally benchmarked standards, and a direct institutional bridge to the United States, delivered in the heart of Addis Ababa.
+          </p>
+
+          <div class="d-flex flex-wrap align-items-center gap-2 text-uppercase small text-white-50 mb-4" style="letter-spacing: 0.08em;">
+            <span class="fw-semibold">In Partnership With</span>
+            <span class="border-top border-secondary flex-grow-1 d-none d-sm-inline-block" style="max-width: 48px;"></span>
+            <span>&mdash; Maharishi International University, USA</span>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2 mb-4">
+            <a href="#cta" class="btn btn-act-gold px-4 py-2 rounded-3">Start Application &rarr;</a>
+            <a href="#programs" class="btn btn-act-outline-dark px-4 py-2 rounded-3">Explore Programs</a>
+            <a href="#programs" class="btn btn-act-outline-dark px-4 py-2 rounded-3">Apply to CAP Program</a>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2">
+            <span class="badge rounded-pill glass-card text-white fw-normal px-3 py-2">
+              <i class="bi bi-star-fill text-act-gold me-1"></i> Internationally accredited
+            </span>
+            <span class="badge rounded-pill glass-card text-white fw-normal px-3 py-2">
+              <i class="bi bi-star-fill text-act-gold me-1"></i> Career-ready learning
+            </span>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="position-relative hero-impact-wrapper">
+            <div class="glass-card rounded-4 p-4 shadow-lg">
+              <div class="d-flex justify-content-between align-items-start mb-4">
+                <div>
+                  <p class="text-act-gold text-uppercase small fw-semibold mb-1" style="letter-spacing: 0.08em;">
+                    Institutional Impact at a Glance
+                  </p>
+                  <h2 class="h4 text-white fw-bold mb-0">ACT is built for outcomes</h2>
+                </div>
+                <span class="rounded-3 d-inline-flex align-items-center justify-content-center flex-shrink-0"
+                      style="width: 42px; height: 42px; background-color: rgba(212, 175, 55, 0.16); border: 1px solid rgba(212, 175, 55, 0.4);">
+                  <i class="bi bi-shield-check text-act-gold fs-5"></i>
+                </span>
+              </div>
+
+              <div class="row row-cols-1 row-cols-sm-2 g-3">
+                <div class="col">
+                  <div class="glass-card rounded-3 p-3 h-100 d-flex align-items-start gap-3">
+                    <span class="rounded-3 d-inline-flex align-items-center justify-content-center flex-shrink-0 bg-dark bg-opacity-50" style="width: 38px; height: 38px;">
+                      <i class="bi bi-mortarboard text-act-gold"></i>
+                    </span>
+                    <div>
+                      <div class="h4 fw-bold text-act-gold font-serif mb-0">1500+</div>
+                      <div class="small text-white-50">Graduates</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="glass-card rounded-3 p-3 h-100 d-flex align-items-start gap-3">
+                    <span class="rounded-3 d-inline-flex align-items-center justify-content-center flex-shrink-0 bg-dark bg-opacity-50" style="width: 38px; height: 38px;">
+                      <i class="bi bi-bank text-act-gold"></i>
+                    </span>
+                    <div>
+                      <div class="h4 fw-bold text-act-gold font-serif mb-0">4,500+</div>
+                      <div class="small text-white-50">Professionals trained and placed successfully</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="glass-card rounded-3 p-3 h-100 d-flex align-items-start gap-3">
+                    <span class="rounded-3 d-inline-flex align-items-center justify-content-center flex-shrink-0 bg-dark bg-opacity-50" style="width: 38px; height: 38px;">
+                      <i class="bi bi-stars text-act-gold"></i>
+                    </span>
+                    <div>
+                      <div class="h4 fw-bold text-act-gold font-serif mb-0">7</div>
+                      <div class="small text-white-50">Academic Programs</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="glass-card rounded-3 p-3 h-100 d-flex align-items-start gap-3">
+                    <span class="rounded-3 d-inline-flex align-items-center justify-content-center flex-shrink-0 bg-dark bg-opacity-50" style="width: 38px; height: 38px;">
+                      <i class="bi bi-shield-check text-act-gold"></i>
+                    </span>
+                    <div>
+                      <div class="h4 fw-bold text-act-gold font-serif mb-0">8+</div>
+                      <div class="small text-white-50">Year of Excellence</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Overlapping gold card -->
+            <div class="hero-bridge-card rounded-4 p-3 shadow mt-3 mt-lg-0">
+              <div class="d-flex align-items-center gap-2 mb-1">
+                <i class="bi bi-globe-americas fs-5"></i>
+                <h3 class="h6 fw-bold mb-0">U.S.-Ethiopia Bridge</h3>
+              </div>
+              <p class="small mb-0 opacity-90">
+                Sholla Technology (USA) and institutional partnerships that expand ACT's reach.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Partner logos carousel -->
+  <section class="bg-white border-bottom py-4">
+    <div class="container-fluid px-0 overflow-hidden partner-marquee" aria-label="Technology Partners and Affiliated Organizations">
+      <div class="partner-marquee-track align-items-center">
+        <!-- First logo set -->
+        <div class="d-flex align-items-center flex-shrink-0">
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="16" r="15" fill="#0b2a5b" stroke="#d4af37" stroke-width="1.5" />
+              <path d="M16 7v18M11 13c2 2 4 3 5 3s3-1 5-3M10 18c2.5 2 4.5 2.5 6 2.5s3.5-.5 6-2.5" stroke="#d4af37" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+            <span class="fw-bold text-act-navy small">Maharishi International University</span>
+          </div>
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="36" height="22" viewBox="0 0 36 22" fill="none" aria-hidden="true">
+              <rect x="2" y="3" width="32" height="16" rx="8" stroke="#C74634" stroke-width="3.5" />
+            </svg>
+            <span class="fw-bold" style="color: #C74634; letter-spacing: 0.06em;">ORACLE</span>
+          </div>
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="34" height="24" viewBox="0 0 34 24" fill="none" aria-hidden="true">
+              <path d="M3 14v-3M8 15V7M13 16V4M18 15V8M23 16V4M28 15V7M33 14v-3" stroke="#049FD9" stroke-width="2.4" stroke-linecap="round" />
+            </svg>
+            <span class="d-flex flex-column lh-1">
+              <span class="fw-bold" style="color: #049FD9; font-size: 0.85rem; letter-spacing: 0.08em;">CISCO</span>
+              <span class="text-secondary" style="font-size: 0.65rem;">Networking Academy</span>
+            </span>
+          </div>
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="30" height="26" viewBox="0 0 30 26" fill="none" aria-hidden="true">
+              <path d="M15 20L9 5c2 0 4 4 6 15zm0 0l-9-9c1.5-1 4 2 9 9zm0 0l-11-3c.5-1.8 3.5-1.2 11 3zm0 0L21 5c-2 0-4 4-6 15zm0 0l9-9c-1.5-1-4 2-9 9zm0 0l11-3c-.5-1.8-3.5-1.2-11 3z" fill="#CF0A2C" />
+            </svg>
+            <span class="fw-bold" style="color: #CF0A2C; letter-spacing: 0.05em;">HUAWEI</span>
+          </div>
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="26" height="28" viewBox="0 0 26 28" fill="none" aria-hidden="true">
+              <path d="M13 2L3 6.5v7.5c0 6.2 4.3 11.4 10 12.8 5.7-1.4 10-6.6 10-12.8V6.5L13 2z" fill="#0f766e" />
+              <path d="M9.5 14l2.5 2.5 5-5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span class="fw-bold text-act-navy" style="letter-spacing: 0.02em;">infosec</span>
+          </div>
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <circle cx="14" cy="14" r="12" fill="#0072CE" />
+              <ellipse cx="14" cy="14" rx="5.5" ry="12" stroke="#ffffff" stroke-width="1.5" />
+              <path d="M2.5 14h23M4.5 9h19M4.5 19h19" stroke="#ffffff" stroke-width="1.4" />
+            </svg>
+            <span class="fw-bold" style="color: #0072CE; letter-spacing: 0.06em;">ICDL</span>
+          </div>
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="34" height="22" viewBox="0 0 34 22" fill="none" aria-hidden="true">
+              <path d="M9.5 18c-3.6 0-6-2.9-6-6.8C3.5 6.8 6.4 4 9.8 4c3 0 5.1 2.2 7.2 5.4C19.1 6.2 21.2 4 24.2 4c3.4 0 6.3 2.8 6.3 7.2 0 3.9-2.4 6.8-6 6.8-2.8 0-4.9-1.9-7.5-5.7C14.4 16.1 12.3 18 9.5 18z" stroke="#0668E1" stroke-width="2.8" stroke-linejoin="round" />
+            </svg>
+            <span class="fw-bold" style="color: #1c2b33;">Meta</span>
+          </div>
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect x="4" y="4" width="20" height="20" rx="5" fill="#0b2a5b" />
+              <path d="M9 14l3.5 3.5L19 10.5" stroke="#f97316" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span class="fw-bold text-act-navy" style="letter-spacing: 0.05em;">PROMETRIC</span>
+          </div>
+        </div>
+
+        <!-- Duplicate set for infinite loop -->
+        <div class="d-flex align-items-center flex-shrink-0" aria-hidden="true">
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="15" fill="#0b2a5b" stroke="#d4af37" stroke-width="1.5" />
+              <path d="M16 7v18M11 13c2 2 4 3 5 3s3-1 5-3M10 18c2.5 2 4.5 2.5 6 2.5s3.5-.5 6-2.5" stroke="#d4af37" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+            <span class="fw-bold text-act-navy small">Maharishi International University</span>
+          </div>
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="36" height="22" viewBox="0 0 36 22" fill="none">
+              <rect x="2" y="3" width="32" height="16" rx="8" stroke="#C74634" stroke-width="3.5" />
+            </svg>
+            <span class="fw-bold" style="color: #C74634; letter-spacing: 0.06em;">ORACLE</span>
+          </div>
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="34" height="24" viewBox="0 0 34 24" fill="none">
+              <path d="M3 14v-3M8 15V7M13 16V4M18 15V8M23 16V4M28 15V7M33 14v-3" stroke="#049FD9" stroke-width="2.4" stroke-linecap="round" />
+            </svg>
+            <span class="d-flex flex-column lh-1">
+              <span class="fw-bold" style="color: #049FD9; font-size: 0.85rem; letter-spacing: 0.08em;">CISCO</span>
+              <span class="text-secondary" style="font-size: 0.65rem;">Networking Academy</span>
+            </span>
+          </div>
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="30" height="26" viewBox="0 0 30 26" fill="none">
+              <path d="M15 20L9 5c2 0 4 4 6 15zm0 0l-9-9c1.5-1 4 2 9 9zm0 0l-11-3c.5-1.8 3.5-1.2 11 3zm0 0L21 5c-2 0-4 4-6 15zm0 0l9-9c-1.5-1-4 2-9 9zm0 0l11-3c-.5-1.8-3.5-1.2-11 3z" fill="#CF0A2C" />
+            </svg>
+            <span class="fw-bold" style="color: #CF0A2C; letter-spacing: 0.05em;">HUAWEI</span>
+          </div>
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="26" height="28" viewBox="0 0 26 28" fill="none">
+              <path d="M13 2L3 6.5v7.5c0 6.2 4.3 11.4 10 12.8 5.7-1.4 10-6.6 10-12.8V6.5L13 2z" fill="#0f766e" />
+              <path d="M9.5 14l2.5 2.5 5-5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span class="fw-bold text-act-navy" style="letter-spacing: 0.02em;">infosec</span>
+          </div>
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <circle cx="14" cy="14" r="12" fill="#0072CE" />
+              <ellipse cx="14" cy="14" rx="5.5" ry="12" stroke="#ffffff" stroke-width="1.5" />
+              <path d="M2.5 14h23M4.5 9h19M4.5 19h19" stroke="#ffffff" stroke-width="1.4" />
+            </svg>
+            <span class="fw-bold" style="color: #0072CE; letter-spacing: 0.06em;">ICDL</span>
+          </div>
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="34" height="22" viewBox="0 0 34 22" fill="none">
+              <path d="M9.5 18c-3.6 0-6-2.9-6-6.8C3.5 6.8 6.4 4 9.8 4c3 0 5.1 2.2 7.2 5.4C19.1 6.2 21.2 4 24.2 4c3.4 0 6.3 2.8 6.3 7.2 0 3.9-2.4 6.8-6 6.8-2.8 0-4.9-1.9-7.5-5.7C14.4 16.1 12.3 18 9.5 18z" stroke="#0668E1" stroke-width="2.8" stroke-linejoin="round" />
+            </svg>
+            <span class="fw-bold" style="color: #1c2b33;">Meta</span>
+          </div>
+          <div class="partner-logo-item d-flex align-items-center gap-2 px-4 px-md-5 text-nowrap">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <rect x="4" y="4" width="20" height="20" rx="5" fill="#0b2a5b" />
+              <path d="M9 14l3.5 3.5L19 10.5" stroke="#f97316" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span class="fw-bold text-act-navy" style="letter-spacing: 0.05em;">PROMETRIC</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academic programs -->
+  <section id="programs" class="py-5 bg-white">
+    <div class="container py-lg-3">
+      <div class="row align-items-end g-4 mb-4">
+        <div class="col-lg-7">
+          <p class="text-act-navy small fw-semibold mb-1">Academic Programs</p>
+          <h2 class="display-6 fw-bold text-act-navy mb-3">
+            World-Class Degrees, <span class="text-act-gold">Ethiopian Roots</span>
+          </h2>
+          <p class="text-secondary mb-0">
+            Explore ACT's academic pathways, designed to reflect local priorities while maintaining the quality and rigor expected from a globally connected institution.
+          </p>
+        </div>
+        <div class="col-lg-5 d-flex justify-content-lg-end">
+          <ul class="nav nav-pills act-tabs gap-2 flex-wrap" id="programTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active rounded-pill px-3 py-2" id="undergrad-tab" data-bs-toggle="pill" data-bs-target="#undergrad-pane" type="button" role="tab" aria-controls="undergrad-pane" aria-selected="true">
+                Undergraduate
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link rounded-pill px-3 py-2" id="postgrad-tab" data-bs-toggle="pill" data-bs-target="#postgrad-pane" type="button" role="tab" aria-controls="postgrad-pane" aria-selected="false">
+                Postgraduate
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link rounded-pill px-3 py-2" id="international-tab" data-bs-toggle="pill" data-bs-target="#international-pane" type="button" role="tab" aria-controls="international-pane" aria-selected="false">
+                International
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-content" id="programTabsContent">
+        <!-- Undergraduate tab -->
+        <div class="tab-pane fade show active" id="undergrad-pane" role="tabpanel" aria-labelledby="undergrad-tab" tabindex="0">
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <h3 class="h4 fw-bold text-act-navy mb-0">Undergraduate Programs</h3>
+            <hr class="flex-grow-1 my-0 text-secondary opacity-25" />
+            <span class="small text-secondary text-nowrap">2 programs</span>
+          </div>
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col">
+              <div class="card h-100 rounded-4 shadow-sm border card-gold-top p-2">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="rounded-3 bg-act-soft p-2 text-act-gold"><i class="bi bi-stars fs-5"></i></span>
+                    <span class="badge rounded-pill bg-act-soft text-act-gold text-uppercase">Undergraduate</span>
+                  </div>
+                  <h4 class="h5 fw-bold text-act-navy mb-2">Bachelor of Computer Science</h4>
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="badge bg-light text-secondary border fw-normal">On Campus</span>
+                    <span class="badge bg-light text-secondary border fw-normal">4 Years</span>
+                  </div>
+                  <p class="card-text text-secondary small mb-3">
+                    Hands-on software development, systems thinking, and problem-solving designed for highly competitive graduates.
+                  </p>
+                  <div class="d-flex flex-wrap gap-2 mb-4">
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Software</span>
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Systems</span>
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Project Work</span>
+                  </div>
+                  <a href="#contact" class="mt-auto text-decoration-none fw-semibold text-act-gold">Program details &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100 rounded-4 shadow-sm border card-gold-top p-2">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="rounded-3 bg-act-soft p-2 text-act-gold"><i class="bi bi-book fs-5"></i></span>
+                    <span class="badge rounded-pill bg-act-soft text-act-gold text-uppercase">Undergraduate</span>
+                  </div>
+                  <h4 class="h5 fw-bold text-act-navy mb-2">Bachelor of Business Administration</h4>
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="badge bg-light text-secondary border fw-normal">On Campus</span>
+                    <span class="badge bg-light text-secondary border fw-normal">4 Years</span>
+                  </div>
+                  <p class="card-text text-secondary small mb-3">
+                    A practical foundation in business, entrepreneurship, finance, and organizational leadership for career readiness.
+                  </p>
+                  <div class="d-flex flex-wrap gap-2 mb-4">
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Business</span>
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Finance</span>
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Career Ready</span>
+                  </div>
+                  <a href="#contact" class="mt-auto text-decoration-none fw-semibold text-act-gold">Program details &rarr;</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Postgraduate tab -->
+        <div class="tab-pane fade" id="postgrad-pane" role="tabpanel" aria-labelledby="postgrad-tab" tabindex="0">
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <h3 class="h4 fw-bold text-act-navy mb-0">Postgraduate Programs</h3>
+            <hr class="flex-grow-1 my-0 text-secondary opacity-25" />
+            <span class="small text-secondary text-nowrap">4 programs</span>
+          </div>
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col">
+              <div class="card h-100 rounded-4 shadow-sm border card-gold-top p-2">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="rounded-3 bg-act-soft p-2 text-act-gold"><i class="bi bi-mortarboard fs-5"></i></span>
+                    <span class="badge rounded-pill bg-act-soft text-act-gold text-uppercase">Postgraduate</span>
+                  </div>
+                  <h4 class="h5 fw-bold text-act-navy mb-2">Master of Business Administration (Regular)</h4>
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="badge bg-light text-secondary border fw-normal">On Campus</span>
+                    <span class="badge bg-light text-secondary border fw-normal">2 Years</span>
+                  </div>
+                  <p class="card-text text-secondary small mb-3">
+                    Executive decision-making, strategic planning, and ethical leadership tailored for managers driving organizational growth.
+                  </p>
+                  <div class="d-flex flex-wrap gap-2 mb-4">
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Leadership</span>
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Strategy</span>
+                  </div>
+                  <a href="#contact" class="mt-auto text-decoration-none fw-semibold text-act-gold">Program details &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100 rounded-4 shadow-sm border card-gold-top p-2">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="rounded-3 bg-act-soft p-2 text-act-gold"><i class="bi bi-laptop fs-5"></i></span>
+                    <span class="badge rounded-pill bg-act-soft text-act-gold text-uppercase">Postgraduate</span>
+                  </div>
+                  <h4 class="h5 fw-bold text-act-navy mb-2">Master of Computer Science (Regular)</h4>
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="badge bg-light text-secondary border fw-normal">On Campus</span>
+                    <span class="badge bg-light text-secondary border fw-normal">2 Years</span>
+                  </div>
+                  <p class="card-text text-secondary small mb-3">
+                    Advanced computing foundations in intelligent systems, scalable cloud infrastructure, and enterprise cybersecurity architecture.
+                  </p>
+                  <div class="d-flex flex-wrap gap-2 mb-4">
+                    <span class="badge rounded-pill border text-act-navy fw-normal">AI</span>
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Cloud</span>
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Security</span>
+                  </div>
+                  <a href="#contact" class="mt-auto text-decoration-none fw-semibold text-act-gold">Program details &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100 rounded-4 shadow-sm border card-gold-top p-2">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="rounded-3 bg-act-soft p-2 text-act-gold"><i class="bi bi-people fs-5"></i></span>
+                    <span class="badge rounded-pill bg-act-soft text-act-gold text-uppercase">Postgraduate</span>
+                  </div>
+                  <h4 class="h5 fw-bold text-act-navy mb-2">Master of Business Administration (Online)</h4>
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="badge bg-light text-secondary border fw-normal">Online</span>
+                    <span class="badge bg-light text-secondary border fw-normal">Flexible</span>
+                  </div>
+                  <p class="card-text text-secondary small mb-3">
+                    A flexible graduate management degree built for working professionals looking to advance leadership and strategic impact.
+                  </p>
+                  <div class="d-flex flex-wrap gap-2 mb-4">
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Leadership</span>
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Remote</span>
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Strategy</span>
+                  </div>
+                  <a href="#contact" class="mt-auto text-decoration-none fw-semibold text-act-gold">Program details &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100 rounded-4 shadow-sm border card-gold-top p-2">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="rounded-3 bg-act-soft p-2 text-act-gold"><i class="bi bi-trophy fs-5"></i></span>
+                    <span class="badge rounded-pill bg-act-soft text-act-gold text-uppercase">Postgraduate</span>
+                  </div>
+                  <h4 class="h5 fw-bold text-act-navy mb-2">Master of Project Management (Online)</h4>
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="badge bg-light text-secondary border fw-normal">Online</span>
+                    <span class="badge bg-light text-secondary border fw-normal">PMI-Aligned</span>
+                  </div>
+                  <p class="card-text text-secondary small mb-3">
+                    Structured training in program delivery, risk governance, and agile execution for complex national and global initiatives.
+                  </p>
+                  <div class="d-flex flex-wrap gap-2 mb-4">
+                    <span class="badge rounded-pill border text-act-navy fw-normal">PMO</span>
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Flexible</span>
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Remote</span>
+                  </div>
+                  <a href="#contact" class="mt-auto text-decoration-none fw-semibold text-act-gold">Program details &rarr;</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- International tab -->
+        <div class="tab-pane fade" id="international-pane" role="tabpanel" aria-labelledby="international-tab" tabindex="0">
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <h3 class="h4 fw-bold text-act-navy mb-0">International Programs</h3>
+            <hr class="flex-grow-1 my-0 text-secondary opacity-25" />
+            <span class="small text-secondary text-nowrap">2 programs</span>
+          </div>
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col">
+              <div class="card h-100 rounded-4 shadow-sm border card-gold-top p-2">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="rounded-3 bg-act-soft p-2 text-act-gold"><i class="bi bi-globe2 fs-5"></i></span>
+                    <span class="badge rounded-pill bg-act-soft text-act-gold text-uppercase">International</span>
+                  </div>
+                  <h4 class="h5 fw-bold text-act-navy mb-2">Online MBA (MIU)</h4>
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="badge bg-light text-secondary border fw-normal">Online</span>
+                    <span class="badge bg-light text-secondary border fw-normal">Partner Pathway</span>
+                  </div>
+                  <p class="card-text text-secondary small mb-3">
+                    An internationally benchmarked graduate business degree delivered in partnership with Maharishi International University, USA.
+                  </p>
+                  <div class="d-flex flex-wrap gap-2 mb-4">
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Flexible</span>
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Self-Paced</span>
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Remote</span>
+                  </div>
+                  <a href="#contact" class="mt-auto text-decoration-none fw-semibold text-act-gold">Program details &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100 rounded-4 shadow-sm border card-gold-top p-2">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="rounded-3 bg-act-soft p-2 text-act-gold"><i class="bi bi-compass fs-5"></i></span>
+                    <span class="badge rounded-pill bg-act-soft text-act-gold text-uppercase">International</span>
+                  </div>
+                  <h4 class="h5 fw-bold text-act-navy mb-2">College Advisement Program (CAP)</h4>
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="badge bg-light text-secondary border fw-normal">Global Bridge</span>
+                    <span class="badge bg-light text-secondary border fw-normal">U.S. Pathway</span>
+                  </div>
+                  <p class="card-text text-secondary small mb-3">
+                    Dedicated academic preparation, transfer advising, and readiness pathways connecting Ethiopian students to U.S. universities.
+                  </p>
+                  <div class="d-flex flex-wrap gap-2 mb-4">
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Flexible</span>
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Self-Paced</span>
+                    <span class="badge rounded-pill border text-act-navy fw-normal">Remote</span>
+                  </div>
+                  <a href="#contact" class="mt-auto text-decoration-none fw-semibold text-act-gold">Program details &rarr;</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact section -->
+  <section id="impact" class="bg-act-navy-gradient text-white py-5">
+    <div class="container py-lg-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5">
+          <p class="text-act-gold text-uppercase small fw-semibold mb-2" style="letter-spacing: 0.08em;">Impact</p>
+          <h2 class="display-6 fw-bold mb-3">
+            Measurable <span class="text-act-gold">Transformation</span> Across Education and Workforce Development
+          </h2>
+          <p class="text-white-50 mb-4">
+            From academic delivery to large-scale consulting and training initiatives, ACT brings together education, technology, and implementation capacity in one institution.
+          </p>
+          <ul class="list-unstyled d-grid gap-3 mb-4">
+            <li class="d-flex align-items-start gap-2">
+              <i class="bi bi-check-circle text-act-gold mt-1"></i>
+              <span>National and regional workforce development delivery</span>
+            </li>
+            <li class="d-flex align-items-start gap-2">
+              <i class="bi bi-check-circle text-act-gold mt-1"></i>
+              <span>Digital transformation consulting for institutions</span>
+            </li>
+            <li class="d-flex align-items-start gap-2">
+              <i class="bi bi-check-circle text-act-gold mt-1"></i>
+              <span>Internationally connected academic and training partnerships</span>
+            </li>
+          </ul>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#capacity" class="btn btn-act-gold px-4 py-2 rounded-3">Our Story &rarr;</a>
+            <a href="#contact" class="btn btn-act-outline-dark px-4 py-2 rounded-3">Talk to Us</a>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="row row-cols-1 row-cols-sm-2 g-4">
+            <div class="col">
+              <div class="glass-card rounded-4 p-4 h-100">
+                <div class="display-6 fw-bold text-act-gold font-serif mb-1">550K+</div>
+                <div class="fw-semibold text-white mb-2">Trained</div>
+                <p class="small text-white-50 mb-0">
+                  Learners, professionals, youth, and women equipped through ACT-led education, digital skills, and workforce development initiatives.
+                </p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="glass-card rounded-4 p-4 h-100">
+                <div class="display-6 fw-bold text-act-gold font-serif mb-1">37+</div>
+                <div class="fw-semibold text-white mb-2">Projects completed</div>
+                <p class="small text-white-50 mb-0">
+                  Consulting, training, and implementation projects delivered with public, private, and development partners.
+                </p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="glass-card rounded-4 p-4 h-100">
+                <div class="display-6 fw-bold text-act-gold font-serif mb-1">14</div>
+                <p class="small text-white-50 mb-0">12 regions and 2 chartered cities</p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="glass-card rounded-4 p-4 h-100">
+                <div class="display-6 fw-bold text-act-gold font-serif mb-1">20+</div>
+                <p class="small text-white-50 mb-0">Years of combined leadership and delivery experience</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service pillars -->
+  <section id="capacity" class="bg-act-cream py-5">
+    <div class="container py-lg-3">
+      <div class="text-center mx-auto mb-5" style="max-width: 920px;">
+        <p class="text-act-navy small fw-semibold mb-1">Core Service Pillars</p>
+        <h2 class="h1 fw-bold text-act-navy mb-3">
+          Integrated Capacity, <span class="text-act-gold">End-to-End Delivery</span>
+        </h2>
+        <p class="text-secondary mx-auto mb-0" style="max-width: 680px;">
+          ACT brings academic programs, consulting, technology, and workforce development together as a unified institutional capability.
+        </p>
+      </div>
+
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+          <div class="card h-100 rounded-4 shadow-sm border card-gold-top p-2">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="rounded-3 bg-act-soft p-2 text-act-gold"><i class="bi bi-mortarboard fs-5"></i></span>
+                <span class="badge rounded-pill bg-act-soft text-act-gold text-uppercase">Pillar</span>
+              </div>
+              <h3 class="h5 fw-bold text-act-navy mb-2">Education &amp; Academic Programs</h3>
+              <p class="small text-secondary mb-4">
+                Accredited undergraduate and postgraduate degrees aligned with international benchmarks and local industry needs.
+              </p>
+              <div class="mt-auto d-flex flex-wrap gap-2">
+                <span class="badge rounded-pill bg-light border text-secondary fw-normal">Degree</span>
+                <span class="badge rounded-pill bg-light border text-secondary fw-normal">Executive</span>
+                <span class="badge rounded-pill bg-light border text-secondary fw-normal">Curriculum</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 rounded-4 shadow-sm border card-gold-top p-2">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="rounded-3 bg-act-soft p-2 text-act-gold"><i class="bi bi-briefcase fs-5"></i></span>
+                <span class="badge rounded-pill bg-act-soft text-act-gold text-uppercase">Pillar</span>
+              </div>
+              <h3 class="h5 fw-bold text-act-navy mb-2">Workforce Development</h3>
+              <p class="small text-secondary mb-4">
+                Large-scale digital literacy, youth employability, and career placement programs across Ethiopia.
+              </p>
+              <div class="mt-auto d-flex flex-wrap gap-2">
+                <span class="badge rounded-pill bg-light border text-secondary fw-normal">Training</span>
+                <span class="badge rounded-pill bg-light border text-secondary fw-normal">Employability</span>
+                <span class="badge rounded-pill bg-light border text-secondary fw-normal">Upskilling</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 rounded-4 shadow-sm border card-gold-top p-2">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="rounded-3 bg-act-soft p-2 text-act-gold"><i class="bi bi-cpu fs-5"></i></span>
+                <span class="badge rounded-pill bg-act-soft text-act-gold text-uppercase">Pillar</span>
+              </div>
+              <h3 class="h5 fw-bold text-act-navy mb-2">Digital Transformation</h3>
+              <p class="small text-secondary mb-4">
+                Modernizing institutional workflows with cloud systems, enterprise platforms, and cybersecurity readiness.
+              </p>
+              <div class="mt-auto d-flex flex-wrap gap-2">
+                <span class="badge rounded-pill bg-light border text-secondary fw-normal">ERP</span>
+                <span class="badge rounded-pill bg-light border text-secondary fw-normal">LMS</span>
+                <span class="badge rounded-pill bg-light border text-secondary fw-normal">Cloud</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 rounded-4 shadow-sm border card-gold-top p-2">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="rounded-3 bg-act-soft p-2 text-act-gold"><i class="bi bi-diagram-3 fs-5"></i></span>
+                <span class="badge rounded-pill bg-act-soft text-act-gold text-uppercase">Pillar</span>
+              </div>
+              <h3 class="h5 fw-bold text-act-navy mb-2">Project &amp; Program Management</h3>
+              <p class="small text-secondary mb-4">
+                End-to-end execution, monitoring, and governance for complex donor-funded and public-sector initiatives.
+              </p>
+              <div class="mt-auto d-flex flex-wrap gap-2">
+                <span class="badge rounded-pill bg-light border text-secondary fw-normal">PMO</span>
+                <span class="badge rounded-pill bg-light border text-secondary fw-normal">MEL</span>
+                <span class="badge rounded-pill bg-light border text-secondary fw-normal">Delivery</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 rounded-4 shadow-sm border card-gold-top p-2">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="rounded-3 bg-act-soft p-2 text-act-gold"><i class="bi bi-patch-check fs-5"></i></span>
+                <span class="badge rounded-pill bg-act-soft text-act-gold text-uppercase">Pillar</span>
+              </div>
+              <h3 class="h5 fw-bold text-act-navy mb-2">Management Consulting</h3>
+              <p class="small text-secondary mb-4">
+                Strategic advisory services that strengthen organizational performance, finance, and institutional capacity.
+              </p>
+              <div class="mt-auto d-flex flex-wrap gap-2">
+                <span class="badge rounded-pill bg-light border text-secondary fw-normal">Strategy</span>
+                <span class="badge rounded-pill bg-light border text-secondary fw-normal">HR</span>
+                <span class="badge rounded-pill bg-light border text-secondary fw-normal">Advisory</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 rounded-4 shadow-sm border-0 bg-act-navy-gradient text-white p-2">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="rounded-3 glass-card p-2 text-act-gold"><i class="bi bi-journals fs-5"></i></span>
+                <span class="badge rounded-pill glass-card text-white-50 text-uppercase">Pillar</span>
+              </div>
+              <h3 class="h5 fw-bold text-white mb-2">Online Learning</h3>
+              <p class="small text-white-50 mb-4">
+                Flexible digital classrooms and self-paced credentials built to connect learners anywhere to global education.
+              </p>
+              <div class="mt-auto d-flex flex-wrap gap-2">
+                <span class="badge rounded-pill glass-card text-white fw-normal">Remote</span>
+                <span class="badge rounded-pill glass-card text-white fw-normal">Flexible</span>
+                <span class="badge rounded-pill glass-card text-white fw-normal">Certification</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <a href="#contact" class="btn bg-white text-act-navy border shadow-sm rounded-3 px-4 py-2 fw-semibold">
+          Explore Services &rarr;
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trusted partners -->
+  <section id="partners" class="bg-white py-5">
+    <div class="container py-lg-3">
+      <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+        <h2 class="display-6 fw-bold text-act-navy mb-2">
+          Our Trusted <span class="text-act-gold">Partners</span>
+        </h2>
+        <p class="text-secondary mb-3">
+          Collaborating with leading organizations to deliver excellence in education and innovation.
+        </p>
+        <div class="gold-divider mx-auto rounded-pill"></div>
+      </div>
+    </div>
+
+    <div class="container-fluid px-0 overflow-hidden partner-marquee py-2" aria-label="Our Trusted Partners Carousel">
+      <div class="partner-marquee-track align-items-center">
+        <!-- First logo set -->
+        <div class="d-flex align-items-center flex-shrink-0">
+          <div class="px-2 px-md-3">
+            <div class="card trusted-partner-card rounded-4 shadow-sm border bg-white d-flex flex-row align-items-center justify-content-center gap-2 px-4 text-nowrap">
+              <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+                <circle cx="13" cy="13" r="11" fill="#0056D2" />
+                <path d="M16.5 9.5a5 5 0 1 0 0 7" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+              <span class="fw-bold" style="color: #0056D2;">coursera</span>
+            </div>
+          </div>
+          <div class="px-2 px-md-3">
+            <div class="card trusted-partner-card rounded-4 shadow-sm border bg-white d-flex flex-row align-items-center justify-content-center gap-2 px-4 text-nowrap">
+              <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+                <path d="M13 2l9 4v6.5c0 5.5-3.8 10-9 11.5-5.2-1.5-9-6-9-11.5V6l9-4z" fill="#0b2a5b" />
+                <path d="M8.5 13.5L13 8l4.5 5.5-4.5 4.5-4.5-4.5z" fill="#d4af37" />
+              </svg>
+              <span class="fw-bold text-act-navy">Dashen Bank</span>
+            </div>
+          </div>
+          <div class="px-2 px-md-3">
+            <div class="card trusted-partner-card rounded-4 shadow-sm border bg-white d-flex flex-row align-items-center justify-content-center gap-2 px-4 text-nowrap">
+              <svg width="30" height="24" viewBox="0 0 30 24" fill="none" aria-hidden="true">
+                <path d="M3 18L15 4h5L10 18H3z" fill="#009639" />
+                <path d="M10 18L20 4h4L15 18h-5z" fill="#FEDD00" />
+                <path d="M15 18L24 4h3l-8 14h-4z" fill="#DA121A" />
+              </svg>
+              <span class="d-flex flex-column lh-1">
+                <span class="fw-bold" style="color: #006b3f; font-size: 0.9rem;">Ethiopian</span>
+                <span class="text-secondary" style="font-size: 0.65rem;">Airlines</span>
+              </span>
+            </div>
+          </div>
+          <div class="px-2 px-md-3">
+            <div class="card trusted-partner-card rounded-4 shadow-sm border bg-white d-flex flex-row align-items-center justify-content-center gap-2 px-4 text-nowrap">
+              <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="20" height="20" rx="5" fill="#0b2a5b" />
+                <path d="M8.5 8.5h9M8.5 13h7M8.5 17.5h9" stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+              <span class="fw-bold text-act-navy">Excellerent</span>
+            </div>
+          </div>
+          <div class="px-2 px-md-3">
+            <div class="card trusted-partner-card rounded-4 shadow-sm border bg-white d-flex flex-row align-items-center justify-content-center gap-2 px-4 text-nowrap">
+              <svg width="28" height="24" viewBox="0 0 28 24" fill="none" aria-hidden="true">
+                <rect x="2" y="4" width="6" height="16" fill="#C8102E" />
+                <rect x="11" y="8" width="6" height="12" fill="#C8102E" />
+                <rect x="20" y="4" width="6" height="16" fill="#334155" />
+              </svg>
+              <span class="d-flex flex-column lh-1">
+                <span class="fw-bold" style="color: #C8102E; font-size: 0.95rem;">giz</span>
+                <span class="text-secondary" style="font-size: 0.62rem;">Ethiopia</span>
+              </span>
+            </div>
+          </div>
+          <div class="px-2 px-md-3">
+            <div class="card trusted-partner-card rounded-4 shadow-sm border bg-white d-flex flex-row align-items-center justify-content-center gap-2 px-4 text-nowrap">
+              <svg width="28" height="24" viewBox="0 0 30 26" fill="none" aria-hidden="true">
+                <path d="M15 20L9 5c2 0 4 4 6 15zm0 0l-9-9c1.5-1 4 2 9 9zm0 0l-11-3c.5-1.8 3.5-1.2 11 3zm0 0L21 5c-2 0-4 4-6 15zm0 0l9-9c-1.5-1-4 2-9 9zm0 0l11-3c-.5-1.8-3.5-1.2-11 3z" fill="#CF0A2C" />
+              </svg>
+              <span class="fw-bold" style="color: #CF0A2C; letter-spacing: 0.05em;">HUAWEI</span>
+            </div>
+          </div>
+          <div class="px-2 px-md-3">
+            <div class="card trusted-partner-card rounded-4 shadow-sm border bg-white d-flex flex-row align-items-center justify-content-center gap-2 px-4 text-nowrap">
+              <svg width="32" height="20" viewBox="0 0 36 22" fill="none" aria-hidden="true">
+                <rect x="2" y="3" width="32" height="16" rx="8" stroke="#C74634" stroke-width="3.5" />
+              </svg>
+              <span class="d-flex flex-column lh-1">
+                <span class="fw-bold" style="color: #C74634; font-size: 0.82rem; letter-spacing: 0.05em;">ORACLE</span>
+                <span class="text-secondary" style="font-size: 0.65rem;">Academy</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Duplicate set for infinite loop -->
+        <div class="d-flex align-items-center flex-shrink-0" aria-hidden="true">
+          <div class="px-2 px-md-3">
+            <div class="card trusted-partner-card rounded-4 shadow-sm border bg-white d-flex flex-row align-items-center justify-content-center gap-2 px-4 text-nowrap">
+              <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+                <circle cx="13" cy="13" r="11" fill="#0056D2" />
+                <path d="M16.5 9.5a5 5 0 1 0 0 7" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+              <span class="fw-bold" style="color: #0056D2;">coursera</span>
+            </div>
+          </div>
+          <div class="px-2 px-md-3">
+            <div class="card trusted-partner-card rounded-4 shadow-sm border bg-white d-flex flex-row align-items-center justify-content-center gap-2 px-4 text-nowrap">
+              <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+                <path d="M13 2l9 4v6.5c0 5.5-3.8 10-9 11.5-5.2-1.5-9-6-9-11.5V6l9-4z" fill="#0b2a5b" />
+                <path d="M8.5 13.5L13 8l4.5 5.5-4.5 4.5-4.5-4.5z" fill="#d4af37" />
+              </svg>
+              <span class="fw-bold text-act-navy">Dashen Bank</span>
+            </div>
+          </div>
+          <div class="px-2 px-md-3">
+            <div class="card trusted-partner-card rounded-4 shadow-sm border bg-white d-flex flex-row align-items-center justify-content-center gap-2 px-4 text-nowrap">
+              <svg width="30" height="24" viewBox="0 0 30 24" fill="none">
+                <path d="M3 18L15 4h5L10 18H3z" fill="#009639" />
+                <path d="M10 18L20 4h4L15 18h-5z" fill="#FEDD00" />
+                <path d="M15 18L24 4h3l-8 14h-4z" fill="#DA121A" />
+              </svg>
+              <span class="d-flex flex-column lh-1">
+                <span class="fw-bold" style="color: #006b3f; font-size: 0.9rem;">Ethiopian</span>
+                <span class="text-secondary" style="font-size: 0.65rem;">Airlines</span>
+              </span>
+            </div>
+          </div>
+          <div class="px-2 px-md-3">
+            <div class="card trusted-partner-card rounded-4 shadow-sm border bg-white d-flex flex-row align-items-center justify-content-center gap-2 px-4 text-nowrap">
+              <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+                <rect x="3" y="3" width="20" height="20" rx="5" fill="#0b2a5b" />
+                <path d="M8.5 8.5h9M8.5 13h7M8.5 17.5h9" stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+              <span class="fw-bold text-act-navy">Excellerent</span>
+            </div>
+          </div>
+          <div class="px-2 px-md-3">
+            <div class="card trusted-partner-card rounded-4 shadow-sm border bg-white d-flex flex-row align-items-center justify-content-center gap-2 px-4 text-nowrap">
+              <svg width="28" height="24" viewBox="0 0 28 24" fill="none">
+                <rect x="2" y="4" width="6" height="16" fill="#C8102E" />
+                <rect x="11" y="8" width="6" height="12" fill="#C8102E" />
+                <rect x="20" y="4" width="6" height="16" fill="#334155" />
+              </svg>
+              <span class="d-flex flex-column lh-1">
+                <span class="fw-bold" style="color: #C8102E; font-size: 0.95rem;">giz</span>
+                <span class="text-secondary" style="font-size: 0.62rem;">Ethiopia</span>
+              </span>
+            </div>
+          </div>
+          <div class="px-2 px-md-3">
+            <div class="card trusted-partner-card rounded-4 shadow-sm border bg-white d-flex flex-row align-items-center justify-content-center gap-2 px-4 text-nowrap">
+              <svg width="28" height="24" viewBox="0 0 30 26" fill="none">
+                <path d="M15 20L9 5c2 0 4 4 6 15zm0 0l-9-9c1.5-1 4 2 9 9zm0 0l-11-3c.5-1.8 3.5-1.2 11 3zm0 0L21 5c-2 0-4 4-6 15zm0 0l9-9c-1.5-1-4 2-9 9zm0 0l11-3c-.5-1.8-3.5-1.2-11 3z" fill="#CF0A2C" />
+              </svg>
+              <span class="fw-bold" style="color: #CF0A2C; letter-spacing: 0.05em;">HUAWEI</span>
+            </div>
+          </div>
+          <div class="px-2 px-md-3">
+            <div class="card trusted-partner-card rounded-4 shadow-sm border bg-white d-flex flex-row align-items-center justify-content-center gap-2 px-4 text-nowrap">
+              <svg width="32" height="20" viewBox="0 0 36 22" fill="none">
+                <rect x="2" y="3" width="32" height="16" rx="8" stroke="#C74634" stroke-width="3.5" />
+              </svg>
+              <span class="d-flex flex-column lh-1">
+                <span class="fw-bold" style="color: #C74634; font-size: 0.82rem; letter-spacing: 0.05em;">ORACLE</span>
+                <span class="text-secondary" style="font-size: 0.65rem;">Academy</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="d-flex flex-column flex-sm-row justify-content-center align-items-stretch align-items-sm-center gap-3 mt-4 pt-2">
+        <a href="#contact" class="btn bg-white text-act-navy border shadow-sm rounded-3 px-4 py-2 fw-semibold">
+          Explore All Our Partners &rarr;
+        </a>
+        <a href="#contact" class="btn btn-act-gold rounded-3 px-4 py-2">
+          <i class="bi bi-people-fill me-1"></i> Become a Partner
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest news -->
+  <section id="news" class="bg-white py-5 border-top">
+    <div class="container py-lg-3">
+      <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+        <span class="badge rounded-pill bg-act-soft text-act-gold border px-3 py-2 mb-2">
+          <i class="bi bi-star-fill me-1"></i> Stay Updated
+        </span>
+        <h2 class="display-6 fw-bold text-act-navy mb-2">
+          Latest News &amp; <span class="text-act-gold">Updates</span>
+        </h2>
+        <p class="text-secondary mb-0">
+          Stay informed about the latest developments, achievements, and opportunities at ACT.
+        </p>
+      </div>
+
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <article class="card h-100 rounded-4 shadow-sm border overflow-hidden">
+            <div class="position-relative">
+              <img src="images/news-masters.jpg" alt="Join Our Regular Master's Programs at ACT" class="card-img-top object-fit-cover" style="height: 200px; object-position: top center;" />
+              <span class="badge badge-act-gold position-absolute top-0 start-0 m-3">Academics</span>
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <div class="small text-secondary mb-2">
+                <i class="bi bi-calendar3 text-act-gold me-1"></i> September 17, 2026
+              </div>
+              <h3 class="h5 fw-bold text-act-navy mb-2">Master's Study Is Not Harder Than You Think</h3>
+              <p class="small text-secondary mb-4">
+                Registration is now open for our regular Master of Computer Science and Master of Business Administration (MBA) programs.
+              </p>
+              <a href="#cta" class="mt-auto text-decoration-none fw-semibold text-act-gold">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card h-100 rounded-4 shadow-sm border overflow-hidden">
+            <div class="position-relative">
+              <img src="images/news-graduation.jpg" alt="ACT Graduation Ceremony Hall" class="card-img-top object-fit-cover" style="height: 200px;" />
+              <span class="badge badge-act-gold position-absolute top-0 start-0 m-3">Events</span>
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <div class="small text-secondary mb-2">
+                <i class="bi bi-calendar3 text-act-gold me-1"></i> August 28, 2026
+              </div>
+              <h3 class="h5 fw-bold text-act-navy mb-2">ACT Celebrates Graduating Class at Annual Commencement</h3>
+              <p class="small text-secondary mb-4">
+                Graduates, faculty, and institutional partners gathered to celebrate academic achievement and career readiness across Ethiopia.
+              </p>
+              <a href="#cta" class="mt-auto text-decoration-none fw-semibold text-act-gold">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card h-100 rounded-4 shadow-sm border overflow-hidden">
+            <div class="position-relative">
+              <img src="images/news-undergraduate.jpg" alt="Join Our Undergraduate Programs at ACT" class="card-img-top object-fit-cover" style="height: 200px; object-position: top center;" />
+              <span class="badge badge-act-gold position-absolute top-0 start-0 m-3">Academics</span>
+            </div>
+            <div class="card-body d-flex flex-column p-4">
+              <div class="small text-secondary mb-2">
+                <i class="bi bi-calendar3 text-act-gold me-1"></i> August 05, 2026
+              </div>
+              <h3 class="h5 fw-bold text-act-navy mb-2">A Degree Opens Doors: Undergraduate Admissions Open</h3>
+              <p class="small text-secondary mb-4">
+                Join our Computer Science and Business Administration programs built around future-ready skills and entrepreneurial mindset.
+              </p>
+              <a href="#cta" class="mt-auto text-decoration-none fw-semibold text-act-gold">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <a href="#cta" class="btn bg-white text-act-navy border shadow-sm rounded-3 px-4 py-2 fw-semibold">
+          View All News &rarr;
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="bg-act-navy-gradient text-white py-5">
+    <div class="container py-lg-4">
+      <div class="text-center mx-auto mb-5" style="max-width: 700px;">
+        <p class="text-act-gold text-uppercase small fw-semibold mb-1" style="letter-spacing: 0.08em;">Student &amp; Graduate Voices</p>
+        <h2 class="display-6 fw-bold mb-2">
+          What Our <span class="text-act-gold">Community</span> Says
+        </h2>
+        <p class="text-white-50 mb-0">
+          Hear from learners, graduates, and partners whose ACT experience shaped their next step.
+        </p>
+      </div>
+
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <div class="glass-card rounded-4 p-4 h-100 d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div class="text-act-gold small">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <i class="bi bi-quote fs-2 text-white-50 opacity-50"></i>
+            </div>
+            <p class="small text-white-50 mb-4">
+              "ACT transformed my career trajectory. I arrived with zero technical background and graduated with the skills and confidence to build enterprise software systems. The curriculum's international benchmarking made a tangible difference when I entered the job market."
+            </p>
+            <div class="mt-auto d-flex align-items-center gap-3">
+              <span class="rounded-circle d-inline-flex align-items-center justify-content-center fw-bold text-dark flex-shrink-0"
+                    style="width: 44px; height: 44px; background-color: var(--act-gold);">AM</span>
+              <div>
+                <div class="fw-bold text-white">Abel Mekonnen</div>
+                <div class="small text-white-50">Graduate &middot; BSc Computer Science</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="glass-card rounded-4 p-4 h-100 d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div class="text-act-gold small">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <i class="bi bi-quote fs-2 text-white-50 opacity-50"></i>
+            </div>
+            <p class="small text-white-50 mb-4">
+              "The Online MBA program allowed me to advance my studies while maintaining my professional responsibilities. The quality of instruction and the real-world applicability of every module were exceptional. ACT's faculty genuinely invest in student success."
+            </p>
+            <div class="mt-auto d-flex align-items-center gap-3">
+              <span class="rounded-circle d-inline-flex align-items-center justify-content-center fw-bold text-dark flex-shrink-0"
+                    style="width: 44px; height: 44px; background-color: var(--act-gold);">RY</span>
+              <div>
+                <div class="fw-bold text-white">Rediet Yohannes</div>
+                <div class="small text-white-50">Graduate &middot; Online MBA</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="glass-card rounded-4 p-4 h-100 d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div class="text-act-gold small">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <i class="bi bi-quote fs-2 text-white-50 opacity-50"></i>
+            </div>
+            <p class="small text-white-50 mb-4">
+              "ACT's project management program is rigorous, internationally aligned, and deeply practical. As a mid-career professional, the PMI-aligned curriculum gave me the credentials and frameworks to lead complex programs with confidence and credibility."
+            </p>
+            <div class="mt-auto d-flex align-items-center gap-3">
+              <span class="rounded-circle d-inline-flex align-items-center justify-content-center fw-bold text-dark flex-shrink-0"
+                    style="width: 44px; height: 44px; background-color: var(--act-gold);">MA</span>
+              <div>
+                <div class="fw-bold text-white">Mekdes Alemu</div>
+                <div class="small text-white-50">Graduate &middot; Master of Project Management</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4 pt-2">
+        <a href="#faq" class="btn btn-link text-act-gold text-decoration-none fw-semibold">
+          See More <i class="bi bi-chevron-down ms-1"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ section -->
+  <section id="faq" class="bg-white py-5">
+    <div class="container py-lg-3">
+      <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+        <h2 class="display-6 fw-bold text-act-navy mb-2">
+          Frequently Asked <span class="text-act-gold">Questions</span>
+        </h2>
+        <p class="text-secondary mb-3">
+          Find answers to common questions about admissions, programs, and campus life at ACT.
+        </p>
+        <div class="gold-divider mx-auto rounded-pill"></div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-9 d-grid gap-4">
+          <!-- Programs and admissions -->
+          <div>
+            <h3 class="h6 text-act-gold text-uppercase fw-bold mb-3" style="letter-spacing: 0.08em;">Programs &amp; Admissions</h3>
+            <div class="accordion shadow-sm rounded-4 overflow-hidden border" id="faqAdmissions">
+              <div class="accordion-item">
+                <h4 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold text-act-navy" type="button" data-bs-toggle="collapse" data-bs-target="#faqAd1" aria-expanded="false" aria-controls="faqAd1">
+                    Can I transfer credits from another institution?
+                  </button>
+                </h4>
+                <div id="faqAd1" class="accordion-collapse collapse" data-bs-parent="#faqAdmissions">
+                  <div class="accordion-body text-secondary small">
+                    Yes, ACT accepts transfer credits from accredited institutions on a case-by-case basis. You will need to provide official transcripts and course descriptions from your previous institution. Our academic committee evaluates transfer requests to ensure alignment with our curriculum standards. Contact the Admissions Office for specific guidance on credit transfer.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h4 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold text-act-navy" type="button" data-bs-toggle="collapse" data-bs-target="#faqAd2" aria-expanded="false" aria-controls="faqAd2">
+                    What programs does ACT provide?
+                  </button>
+                </h4>
+                <div id="faqAd2" class="accordion-collapse collapse" data-bs-parent="#faqAdmissions">
+                  <div class="accordion-body text-secondary small">
+                    ACT offers accredited undergraduate programs in BSc in Computer Science and BA in Business Administration, as well as graduate programs including MBA (Regular, Online, and International), MSc in Computer Science, and Online Master's in Project Management. We also provide over 100 professional training courses in technology, business, leadership, and soft skills.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h4 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold text-act-navy" type="button" data-bs-toggle="collapse" data-bs-target="#faqAd3" aria-expanded="false" aria-controls="faqAd3">
+                    How can I apply for admission?
+                  </button>
+                </h4>
+                <div id="faqAd3" class="accordion-collapse collapse" data-bs-parent="#faqAdmissions">
+                  <div class="accordion-body text-secondary small">
+                    You can apply online through our website by visiting the Apply Now page. Create an account, fill out the application form, upload the required documents (transcripts, matric results, national ID, and passport photos), and submit. Our admissions team will review your application and notify you via email within 5&ndash;7 business days.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Professional training -->
+          <div>
+            <h3 class="h6 text-act-gold text-uppercase fw-bold mb-3" style="letter-spacing: 0.08em;">Professional Training</h3>
+            <div class="accordion shadow-sm rounded-4 overflow-hidden border" id="faqTraining">
+              <div class="accordion-item">
+                <h4 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold text-act-navy" type="button" data-bs-toggle="collapse" data-bs-target="#faqTr1" aria-expanded="false" aria-controls="faqTr1">
+                    How do I enroll in a professional training course?
+                  </button>
+                </h4>
+                <div id="faqTr1" class="accordion-collapse collapse" data-bs-parent="#faqTraining">
+                  <div class="accordion-body text-secondary small">
+                    Browse our training catalog on the Professional Training page, select the course that interests you, and click "Apply." You can register online or visit our campus to enroll in person. Group discounts are available for organizations enrolling three or more participants.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h4 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold text-act-navy" type="button" data-bs-toggle="collapse" data-bs-target="#faqTr2" aria-expanded="false" aria-controls="faqTr2">
+                    Can training courses be customized for organizations?
+                  </button>
+                </h4>
+                <div id="faqTr2" class="accordion-collapse collapse" data-bs-parent="#faqTraining">
+                  <div class="accordion-body text-secondary small">
+                    Absolutely. ACT specializes in designing tailored training programs for corporate clients, government agencies, and NGOs. We have successfully delivered custom programs for organizations like Ethiopian Airlines, Ethiotelecom, Dashen Bank, and many others.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quality and recognition -->
+          <div>
+            <h3 class="h6 text-act-gold text-uppercase fw-bold mb-3" style="letter-spacing: 0.08em;">Quality &amp; Recognition</h3>
+            <div class="accordion shadow-sm rounded-4 overflow-hidden border" id="faqQuality">
+              <div class="accordion-item">
+                <h4 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold text-act-navy" type="button" data-bs-toggle="collapse" data-bs-target="#faqQu1" aria-expanded="false" aria-controls="faqQu1">
+                    What makes ACT different from other institutions?
+                  </button>
+                </h4>
+                <div id="faqQu1" class="accordion-collapse collapse" data-bs-parent="#faqQuality">
+                  <div class="accordion-body text-secondary small">
+                    ACT stands out for its strong industry partnerships with global organizations such as Oracle, Cisco, Coursera, Huawei, ICDL, and Infosec, providing students with access to internationally recognized certifications alongside their degrees.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h4 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold text-act-navy" type="button" data-bs-toggle="collapse" data-bs-target="#faqQu2" aria-expanded="false" aria-controls="faqQu2">
+                    Are the training programs industry-recognized?
+                  </button>
+                </h4>
+                <div id="faqQu2" class="accordion-collapse collapse" data-bs-parent="#faqQuality">
+                  <div class="accordion-body text-secondary small">
+                    Yes, all our professional training programs align with industry standards, and many lead to internationally recognized certifications from partners such as Oracle, Cisco, AWS, and others.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h4 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold text-act-navy" type="button" data-bs-toggle="collapse" data-bs-target="#faqQu3" aria-expanded="false" aria-controls="faqQu3">
+                    Is ACT accredited?
+                  </button>
+                </h4>
+                <div id="faqQu3" class="accordion-collapse collapse" data-bs-parent="#faqQuality">
+                  <div class="accordion-body text-secondary small">
+                    Yes, ACT is a fully accredited higher education institution recognized by the Education and Training Authority (ETA). Our programs meet both national and international quality standards.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Student support -->
+          <div>
+            <h3 class="h6 text-act-gold text-uppercase fw-bold mb-3" style="letter-spacing: 0.08em;">Student Support &amp; Services</h3>
+            <div class="accordion shadow-sm rounded-4 overflow-hidden border" id="faqSupport">
+              <div class="accordion-item">
+                <h4 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold text-act-navy" type="button" data-bs-toggle="collapse" data-bs-target="#faqSu1" aria-expanded="false" aria-controls="faqSu1">
+                    What support services are available for students?
+                  </button>
+                </h4>
+                <div id="faqSu1" class="accordion-collapse collapse" data-bs-parent="#faqSupport">
+                  <div class="accordion-body text-secondary small">
+                    ACT provides comprehensive student support, including academic advising, career counseling, mental health resources, tutoring services, library access with digital resources, IT support, and a dedicated student affairs office.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h4 class="accordion-header">
+                  <button class="accordion-button collapsed fw-semibold text-act-navy" type="button" data-bs-toggle="collapse" data-bs-target="#faqSu2" aria-expanded="false" aria-controls="faqSu2">
+                    What career services does ACT provide?
+                  </button>
+                </h4>
+                <div id="faqSu2" class="accordion-collapse collapse" data-bs-parent="#faqSupport">
+                  <div class="accordion-body text-secondary small">
+                    Our Career Services Center offers resume-writing workshops, interview preparation, job-search assistance, networking events with employers, internship placements, and career fairs connecting graduates with leading companies.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to action -->
+  <section id="cta" class="bg-act-navy-gradient text-white py-5">
+    <div class="container py-lg-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <p class="text-act-gold text-uppercase small fw-semibold mb-2" style="letter-spacing: 0.08em;">Begin Your Journey</p>
+          <h2 class="display-6 fw-bold mb-3">Ready to Build Your Future with ACT?</h2>
+          <p class="text-white-50 mb-4" style="max-width: 650px;">
+            Whether you are a prospective student, institutional partner, or donor organization, ACT's admissions team and program advisors are prepared to guide your next step. Reach out today.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#contact" class="btn btn-act-gold px-4 py-2 rounded-3">Start Application &rarr;</a>
+            <a href="#contact" class="btn btn-act-outline-dark px-4 py-2 rounded-3">Send an Inquiry</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact section -->
+  <section id="contact" class="bg-white py-5">
+    <div class="container py-lg-3">
+      <div class="text-center mx-auto mb-5" style="max-width: 660px;">
+        <h2 class="display-6 fw-bold text-act-navy mb-2">
+          Contact <span class="text-act-gold">Information</span>
+        </h2>
+        <div class="gold-divider mx-auto rounded-pill mb-3"></div>
+        <p class="text-secondary mb-0">
+          Have questions or want to learn more? We'd love to hear from you.
+        </p>
+      </div>
+
+      <div class="row g-4 align-items-stretch">
+        <!-- Contact form -->
+        <div class="col-lg-6">
+          <div class="card h-100 rounded-4 shadow-sm border p-3 p-md-4">
+            <div class="card-body">
+              <form>
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <label for="firstName" class="form-label small fw-semibold text-act-navy">First Name</label>
+                    <input type="text" class="form-control bg-light border-0 py-2" id="firstName" placeholder="Abel" required />
+                  </div>
+                  <div class="col-sm-6">
+                    <label for="lastName" class="form-label small fw-semibold text-act-navy">Last Name</label>
+                    <input type="text" class="form-control bg-light border-0 py-2" id="lastName" placeholder="Mekonnen" required />
+                  </div>
+                  <div class="col-12">
+                    <label for="contactEmail" class="form-label small fw-semibold text-act-navy">Email Address</label>
+                    <input type="email" class="form-control bg-light border-0 py-2" id="contactEmail" placeholder="name@example.com" required />
+                  </div>
+                  <div class="col-12">
+                    <label for="contactSubject" class="form-label small fw-semibold text-act-navy">Subject</label>
+                    <input type="text" class="form-control bg-light border-0 py-2" id="contactSubject" placeholder="Admissions Inquiry" required />
+                  </div>
+                  <div class="col-12">
+                    <label for="contactMessage" class="form-label small fw-semibold text-act-navy">Message</label>
+                    <textarea class="form-control bg-light border-0" id="contactMessage" rows="4" placeholder="How can we help you?" required></textarea>
+                  </div>
+                  <div class="col-12 pt-2">
+                    <button type="submit" class="btn btn-act-gold px-4 py-2 rounded-3 w-100 w-sm-auto">
+                      <i class="bi bi-send me-1"></i> Send Message
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact details -->
+        <div class="col-lg-6">
+          <div class="d-grid gap-3 h-100">
+            <div class="card rounded-4 shadow-sm border p-3">
+              <div class="card-body d-flex align-items-start gap-3 p-2">
+                <span class="rounded-3 d-inline-flex align-items-center justify-content-center flex-shrink-0 text-act-gold"
+                      style="width: 44px; height: 44px; background-color: var(--act-navy);">
+                  <i class="bi bi-geo-alt fs-5"></i>
+                </span>
+                <div>
+                  <h3 class="h6 fw-bold text-act-navy mb-1">Address</h3>
+                  <p class="small text-secondary mb-0">ACT Building, 4kilo Behind Abrehot Library</p>
+                  <p class="small text-secondary mb-0">Addis Ababa, Ethiopia</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card rounded-4 shadow-sm border p-3">
+              <div class="card-body d-flex align-items-start gap-3 p-2">
+                <span class="rounded-3 d-inline-flex align-items-center justify-content-center flex-shrink-0 text-act-gold"
+                      style="width: 44px; height: 44px; background-color: var(--act-navy);">
+                  <i class="bi bi-telephone fs-5"></i>
+                </span>
+                <div>
+                  <h3 class="h6 fw-bold text-act-navy mb-1">Phone</h3>
+                  <p class="small text-secondary mb-0">+251-955-040-404</p>
+                  <p class="small text-secondary mb-0">+251-944-150-000</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card rounded-4 shadow-sm border p-3">
+              <div class="card-body d-flex align-items-start gap-3 p-2">
+                <span class="rounded-3 d-inline-flex align-items-center justify-content-center flex-shrink-0 text-act-gold"
+                      style="width: 44px; height: 44px; background-color: var(--act-navy);">
+                  <i class="bi bi-envelope fs-5"></i>
+                </span>
+                <div>
+                  <h3 class="h6 fw-bold text-act-navy mb-1">Email</h3>
+                  <p class="small text-secondary mb-0">info@act.edu.et</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card rounded-4 shadow-sm border-0 bg-act-navy-gradient text-white p-3" style="border-left: 4px solid var(--act-gold) !important;">
+              <div class="card-body p-2">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <span class="rounded-3 glass-card d-inline-flex align-items-center justify-content-center flex-shrink-0 text-act-gold"
+                        style="width: 40px; height: 40px;">
+                    <i class="bi bi-clock fs-5"></i>
+                  </span>
+                  <h3 class="h6 fw-bold text-white mb-0">Office Hours</h3>
+                </div>
+                <ul class="list-unstyled small mb-0 d-grid gap-1">
+                  <li class="d-flex justify-content-between gap-2">
+                    <span class="text-white-50">Monday &ndash; Friday</span>
+                    <span class="text-act-gold">9:00 AM - 5:00 PM</span>
+                  </li>
+                  <li class="d-flex justify-content-between gap-2">
+                    <span class="text-white-50">Saturday</span>
+                    <span class="text-act-gold">9:00 AM - 12:00 PM</span>
+                  </li>
+                  <li class="d-flex justify-content-between gap-2">
+                    <span class="text-white-50">Sunday</span>
+                    <span class="text-act-gold">Closed</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-act-footer text-white-50 py-5">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="images/act-logo.png" alt="American College of Technology Logo" width="56" height="56" class="flex-shrink-0" />
+            <div>
+              <div class="fw-bold text-white font-serif">ACT</div>
+              <div class="small text-white-50">American College of Technology</div>
+            </div>
+          </div>
+          <p class="small mb-2">
+            A leading higher education and consulting institution dedicated to developing globally competitive professionals.
+          </p>
+          <p class="small fst-italic text-act-gold mb-3">
+            &ldquo;Place for dreamers, thinkers, and doers&rdquo;
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#contact" class="btn btn-sm glass-card rounded-circle text-white-50 p-0 d-inline-flex align-items-center justify-content-center" style="width: 34px; height: 34px;" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#contact" class="btn btn-sm glass-card rounded-circle text-white-50 p-0 d-inline-flex align-items-center justify-content-center" style="width: 34px; height: 34px;" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+            <a href="#contact" class="btn btn-sm glass-card rounded-circle text-white-50 p-0 d-inline-flex align-items-center justify-content-center" style="width: 34px; height: 34px;" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#contact" class="btn btn-sm glass-card rounded-circle text-white-50 p-0 d-inline-flex align-items-center justify-content-center" style="width: 34px; height: 34px;" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#contact" class="btn btn-sm glass-card rounded-circle text-white-50 p-0 d-inline-flex align-items-center justify-content-center" style="width: 34px; height: 34px;" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#contact" class="btn btn-sm glass-card rounded-circle text-white-50 p-0 d-inline-flex align-items-center justify-content-center" style="width: 34px; height: 34px;" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2 offset-lg-1">
+          <h4 class="h6 text-act-gold text-uppercase fw-bold mb-3">Academics</h4>
+          <ul class="list-unstyled small d-grid gap-2 mb-0">
+            <li><a href="#programs" class="link-light link-opacity-75 text-decoration-none">Undergraduate Programs</a></li>
+            <li><a href="#programs" class="link-light link-opacity-75 text-decoration-none">Postgraduate Programs</a></li>
+            <li><a href="#capacity" class="link-light link-opacity-75 text-decoration-none">Professional Training</a></li>
+            <li><a href="#capacity" class="link-light link-opacity-75 text-decoration-none">Consulting Services</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="h6 text-act-gold text-uppercase fw-bold mb-3">Resources</h4>
+          <ul class="list-unstyled small d-grid gap-2 mb-0">
+            <li><a href="#news" class="link-light link-opacity-75 text-decoration-none">News &amp; Updates</a></li>
+            <li><a href="#news" class="link-light link-opacity-75 text-decoration-none">Events</a></li>
+            <li><a href="#faq" class="link-light link-opacity-75 text-decoration-none">FAQ</a></li>
+            <li><a href="#cta" class="link-light link-opacity-75 text-decoration-none">Student Portal</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="h6 text-act-gold text-uppercase fw-bold mb-3">Contact</h4>
+          <ul class="list-unstyled small d-grid gap-2 mb-0">
+            <li><i class="bi bi-geo-alt text-act-gold me-2"></i>4kilo ACT Building, Addis Ababa, Ethiopia</li>
+            <li><i class="bi bi-envelope text-act-gold me-2"></i>info@act.edu.et</li>
+            <li><i class="bi bi-telephone text-act-gold me-2"></i>+251-955-040-404</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 pt-4 small">
+        <div>&copy; 2026 American College of Technology. All rights reserved.</div>
+        <div class="d-flex gap-3">
+          <a href="#contact" class="link-light link-opacity-50 text-decoration-none">Privacy Policy</a>
+          <a href="#contact" class="link-light link-opacity-50 text-decoration-none">Terms &amp; Conditions</a>
+          <a href="#contact" class="link-light link-opacity-50 text-decoration-none">Refund Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
